@@ -1,0 +1,14 @@
+{
+  "name": "designway",
+  "owner": { "name": "Designway", "url": "https://designway.md" },
+  "metadata": { "description": "Designway for Claude Code: measured design systems and a browser critique for the UI your agent builds." },
+  "plugins": [
+    {
+      "name": "designway",
+      "source": "./designway",
+      "description": "Before Claude builds UI it picks a measured style from a real product, then critiques the result in a real browser and fixes it.",
+      "category": "design",
+      "homepage": "https://designway.md/connect"
+    }
+  ]
+}

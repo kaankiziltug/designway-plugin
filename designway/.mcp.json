@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "designway": { "type": "http", "url": "https://api.designway.md/mcp" }
+  }
+}
