@@ -1,0 +1,45 @@
+{
+  "name": "designway",
+  "version": "0.2.0",
+  "description": "Measured design systems from real products, fitted to your brand color, and a browser critique for the UI your agent builds.",
+  "author": {
+    "name": "Designway",
+    "email": "support@designway.md",
+    "url": "https://designway.md"
+  },
+  "homepage": "https://designway.md/connect",
+  "repository": "https://github.com/kaankiziltug/designway-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "design",
+    "ui",
+    "design-system",
+    "accessibility",
+    "critique",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Designway",
+    "shortDescription": "Real design systems and a critique for the UI you build",
+    "longDescription": "Before Codex writes UI it picks a measured style from a real product (websites, decks, emails, dashboards, docs, app screens), fits it to your brand color with WCAG AA checks, then renders the result in a real browser and fixes what the critique finds.",
+    "developerName": "Designway",
+    "category": "Creativity",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://designway.md",
+    "privacyPolicyURL": "https://designway.md/privacy",
+    "termsOfServiceURL": "https://designway.md/terms",
+    "supportURL": "mailto:support@designway.md",
+    "defaultPrompt": [
+      "Build a pricing page for a calm, trustworthy fintech in a real measured style.",
+      "Restyle this page with our brand color #0f766e and keep it accessible.",
+      "Critique this page and fix everything it reports."
+    ],
+    "brandColor": "#111111",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "designway",
+  "interface": {
+    "displayName": "Designway"
+  },
+  "plugins": [
+    {
+      "name": "designway",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kaankiziltug/designway-plugin.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

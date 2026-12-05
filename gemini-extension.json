@@ -1,0 +1,12 @@
+{
+  "name": "designway",
+  "version": "0.2.0",
+  "description": "Measured design systems from real products, fitted to your brand color, and a browser critique for the UI your agent builds.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "designway": {
+      "type": "http",
+      "url": "https://api.designway.md/mcp"
+    }
+  }
+}

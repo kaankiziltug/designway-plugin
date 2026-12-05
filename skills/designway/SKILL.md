@@ -34,6 +34,7 @@ Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user a
   - `tailwind` for a Tailwind project
   - `email` for an email
   - `slides` for a deck
+- If the user has a brand color, call `adapt_style` with it (`format: "tailwind"` for Tailwind) and build with those tokens instead of swapping the accent by hand. It keeps the brand AA-accessible and tells you which tokens to use for buttons, links and tints.
 
 ## 3. Build
 
