@@ -29,7 +29,6 @@ Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user a
 - Then the format you will build with:
   - `tokens_css` for plain CSS
   - `tailwind` for a Tailwind project
-  - `shadcn` for a shadcn/ui project (the theme variables its components read)
   - `design_tokens` when the user wants tokens for Figma or Style Dictionary
   - `motion` before adding transitions or animation
   - `email` for an email

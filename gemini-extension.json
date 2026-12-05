@@ -1,6 +1,6 @@
 {
   "name": "designway",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Measured design systems from real products, fitted to your brand color, and a browser critique for the UI your agent builds.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
