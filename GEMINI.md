@@ -21,7 +21,7 @@ Call `search_styles` with the brief in plain words: the product, its audience an
 | annual, impact or research report | `reports` |
 | iOS app screen | `apps` |
 
-Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user asked for it. Pick the hit whose mood and "best for" fit the brief.
+Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user asked for it. Pick the hit whose mood and "best for" fit the brief. If two hits are close, `compare_styles` shows them side by side; if the pick is near but not right, `similar_styles` gives alternatives.
 
 ## 2. Read it
 
@@ -29,6 +29,9 @@ Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user a
 - Then the format you will build with:
   - `tokens_css` for plain CSS
   - `tailwind` for a Tailwind project
+  - `shadcn` for a shadcn/ui project (the theme variables its components read)
+  - `design_tokens` when the user wants tokens for Figma or Style Dictionary
+  - `motion` before adding transitions or animation
   - `email` for an email
   - `slides` for a deck
 - If the user has a brand color, call `adapt_style` with it (`format: "tailwind"` for Tailwind) and build with those tokens instead of swapping the accent by hand. It keeps the brand AA-accessible and tells you which tokens to use for buttons, links and tints.

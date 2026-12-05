@@ -1,6 +1,6 @@
 {
   "name": "designway",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Measured design systems from real sites, decks, emails and dashboards. Before you build UI it picks a real style, fits it to your brand color, then critiques the result in a browser and fixes it. Uses the hosted Designway MCP (sign in once).",
   "author": {
     "name": "Designway",

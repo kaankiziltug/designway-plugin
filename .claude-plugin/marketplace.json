@@ -14,7 +14,7 @@
       "description": "Before Claude builds UI it picks a measured style from a real product, then critiques the result in a real browser and fixes it.",
       "category": "design",
       "homepage": "https://designway.md/connect",
-      "version": "0.2.0"
+      "version": "0.2.1"
     }
   ]
 }
