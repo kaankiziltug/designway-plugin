@@ -29,7 +29,7 @@ Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user a
 ## 1b. Several pages or deliverables: one system, many references
 
 - **Identity from one style.** Colors, type, spacing and radii come from the single style you picked (or `adapt_style` with the brand color). Never mix tokens from several styles: that reads as a patchwork, not as original.
-- **Structure from many.** For every page beyond the home page (pricing, about, careers, sign-up, security, customers, changelog…), call `search_styles` with `kind: "pages"` and that `page_type`, read one or two hits (`get_style`, `brief` then `design_md`) for their sections, order and layout patterns, and build the page with your one system's tokens. Take the structure, never the other site's look, copy or images.
+- **Structure from many.** For every page beyond the home page (pricing, about, careers, sign-up, security, customers, changelog…), call `page_patterns` with that page type and your style id. It returns the outline real pages of that type share, optional sections, common layouts per section and the example pages closest to your style. Build that outline with your one system's tokens; for more detail, `get_style` on one of the listed pages. Take the structure, never another site's look, copy or images.
 - **Matching deck, email or docs.** Call `similar_styles` with your style id and `kind` set to `slides`, `email` or `docs`, so every deliverable reads as one brand.
 - **More options.** Results are spread across different directions on purpose: pick the one that fits the brief, not automatically the first. To see others, search again with `exclude` set to the ids already shown.
 

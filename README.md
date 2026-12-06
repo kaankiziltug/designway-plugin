@@ -34,8 +34,9 @@ Each one opens designway.md in your browser the first time: sign in and click **
 
 ## What's inside
 
-- **MCP server:** the hosted Designway MCP at `https://api.designway.md/mcp`, with six tools:
+- **MCP server:** the hosted Designway MCP at `https://api.designway.md/mcp`, with seven tools:
   - `search_styles`: find measured styles that fit a brief
+  - `page_patterns`: how real pages of one type (pricing, about, careers, sign-up…) are built: shared sections in order, layouts, pages to study
   - `get_style`: one style as a brief, DESIGN.md, CSS tokens, Tailwind, W3C design tokens, motion, slides or email
   - `adapt_style`: put your brand color into a style, with every button, link and tint checked against WCAG AA
   - `similar_styles` and `compare_styles`: alternatives to a pick, and candidates side by side
