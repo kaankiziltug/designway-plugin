@@ -32,7 +32,7 @@
     "websiteURL": "https://designway.md",
     "privacyPolicyURL": "https://designway.md/privacy",
     "termsOfServiceURL": "https://designway.md/terms",
-    "supportURL": "mailto:support@designway.md",
+    "supportURL": "https://github.com/kaankiziltug/designway-plugin/issues",
     "defaultPrompt": [
       "Build a pricing page for a calm, trustworthy fintech in a real measured style.",
       "Restyle this page with our brand color #0f766e and keep it accessible.",
