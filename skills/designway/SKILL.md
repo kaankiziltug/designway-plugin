@@ -24,7 +24,7 @@ Call `search_styles` with the brief in plain words: the product, its audience an
 | annual, impact or research report | `reports` |
 | iOS app screen | `apps` |
 
-Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user asked for it. Pick the hit whose mood and "best for" fit the brief. If two hits are close, `compare_styles` shows them side by side; if the pick is near but not right, `similar_styles` gives alternatives.
+Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user asked for it. Pick the hit whose product, audience and mood are closest to the brief: you will follow its look closely, so a furniture shop should follow a calm retail page, not a gadget launch. If two hits are close, `compare_styles` shows them side by side; if the pick is near but not right, `similar_styles` gives alternatives.
 
 ## 1b. Several pages or deliverables: one system, many references
 
@@ -35,7 +35,7 @@ Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user a
 
 ## 2. Read it
 
-- `get_style` with `format: "brief"` to learn the rules.
+- `get_style` with `format: "brief"`: it returns screenshots of the reference page plus its measured rules. Look at the screenshots closely; they are the target look.
 - Then the format you will build with:
   - `tokens_css` for plain CSS
   - `tailwind` for a Tailwind project
@@ -52,10 +52,11 @@ The style gives you the system. The brief still deserves a page with character a
 - **Deliver the whole brief.** Build every section and state the brief lists, with specific, believable copy for that product and audience. Never cut content to keep a page tidy.
 - **Use the system as given.** Take the style's neutrals, type scale, spacing and radii. Use its typefaces, or the free alternatives it names. Don't fall back to Inter or the system font unless the style uses them.
 - **Give the page a point of view.** Use at least one bold, memorable moment that fits the brand: a striking hero, a confident type size, a color band, an unusual layout. Vary layouts from section to section. A measured system is not a reason to play safe or center everything in cards.
-- **Signature moves, sparingly.** Apply the reference's signature moves once or twice per page.
-- **Brand color.** If the user gave a brand color, it wins. Otherwise don't reuse the reference brand's accent as-is: pick your own or shift its hue clearly.
+- **Look like the reference, serve the brief.** Take the reference's headline treatment, density, section rhythm, surfaces and signature moves through the whole page, so someone who knows it sees the family resemblance. Where the reference and the brief conflict, the brief wins: build everything the brief asks for, and leave behind what belongs to the reference's own product (its photos, device mockups, promo banners).
+- **Brand color.** If the user gave a brand color, it takes the accent role. Otherwise keep the reference's accent only if it suits the user's product and tone; if not, pick one that does, in the same role.
 - **Visible by default.** No scroll-triggered reveals that start at opacity 0 or scale 0: screenshots, print and previews would show blanks. Charts must draw their data on load.
 - **Nothing borrowed.** Never copy the reference site's name, logo, imagery or copy.
+- **Accessible charts and labels.** Give a chart `role="img"` and an `aria-label` that states what it shows; put `aria-label` only on elements that have a role (a button, a link, an svg with `role="img"`), never on a plain div or span.
 
 ## 4. Critique, then fix without flattening
 
