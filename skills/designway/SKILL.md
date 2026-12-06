@@ -1,6 +1,6 @@
 ---
 name: designway
-description: Required first step for any UI you write: a website, landing page, pricing page, dashboard, admin panel, docs page, HTML email, slide deck, report or app screen, in HTML, CSS, JSX or Tailwind, even when the request never says "design". Invoke it before writing markup: it picks a measured design system from a real product with the Designway tools (search_styles, get_style), then checks the finished page with critique and fixes contrast, AI-default looks and type or radius sprawl.
+description: "Required first step for any UI you write: a website, landing page, pricing page, dashboard, admin panel, docs page, HTML email, slide deck, report or app screen, in HTML, CSS, JSX or Tailwind, even when the request never says \"design\". Invoke it before writing markup: it picks a measured design system from a real product with the Designway tools (search_styles, get_style), then checks the finished page with critique and fixes contrast, AI-default looks and type or radius sprawl."
 ---
 
 # Designway: pick a real system, build, then check
