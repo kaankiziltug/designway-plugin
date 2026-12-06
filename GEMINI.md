@@ -13,7 +13,7 @@ Call `search_styles` with the brief in plain words: the product, its audience an
 | Building | kind |
 |---|---|
 | website or landing page | `web` (default) |
-| pricing, blog, changelog, sign-in or product page | `pages` (+ `page_type`) |
+| one page type: pricing, about, careers, sign-up, security, changelog, blog… | `pages` (+ `page_type`) |
 | dashboard or admin panel | `dashboard` |
 | documentation | `docs` |
 | marketing or transactional email | `email` |
@@ -22,6 +22,13 @@ Call `search_styles` with the brief in plain words: the product, its audience an
 | iOS app screen | `apps` |
 
 Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user asked for it. Pick the hit whose mood and "best for" fit the brief. If two hits are close, `compare_styles` shows them side by side; if the pick is near but not right, `similar_styles` gives alternatives.
+
+## 1b. Several pages or deliverables: one system, many references
+
+- **Identity from one style.** Colors, type, spacing and radii come from the single style you picked (or `adapt_style` with the brand color). Never mix tokens from several styles: that reads as a patchwork, not as original.
+- **Structure from many.** For every page beyond the home page (pricing, about, careers, sign-up, security, customers, changelog…), call `search_styles` with `kind: "pages"` and that `page_type`, read one or two hits (`get_style`, `brief` then `design_md`) for their sections, order and layout patterns, and build the page with your one system's tokens. Take the structure, never the other site's look, copy or images.
+- **Matching deck, email or docs.** Call `similar_styles` with your style id and `kind` set to `slides`, `email` or `docs`, so every deliverable reads as one brand.
+- **More options.** Results are spread across different directions on purpose: pick the one that fits the brief, not automatically the first. To see others, search again with `exclude` set to the ids already shown.
 
 ## 2. Read it
 
