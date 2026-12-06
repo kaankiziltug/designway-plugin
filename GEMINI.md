@@ -44,12 +44,17 @@ Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user a
 
 ## 3. Build
 
-- Use the style's neutrals, type scale, spacing and radii as given.
-- Apply its signature moves sparingly: once or twice per page.
-- If the user gave a brand color, it wins. Otherwise do not reuse the reference brand's accent as-is: pick your own or shift its hue clearly.
-- Never copy the reference site's name, logo, imagery or copy.
+The style gives you the system. The brief still deserves a page with character and full content.
 
-## 4. Critique, then fix
+- **Deliver the whole brief.** Build every section and state the brief lists, with specific, believable copy for that product and audience. Never cut content to keep a page tidy.
+- **Use the system as given.** Take the style's neutrals, type scale, spacing and radii. Use its typefaces, or the free alternatives it names. Don't fall back to Inter or the system font unless the style uses them.
+- **Give the page a point of view.** Use at least one bold, memorable moment that fits the brand: a striking hero, a confident type size, a color band, an unusual layout. Vary layouts from section to section. A measured system is not a reason to play safe or center everything in cards.
+- **Signature moves, sparingly.** Apply the reference's signature moves once or twice per page.
+- **Brand color.** If the user gave a brand color, it wins. Otherwise don't reuse the reference brand's accent as-is: pick your own or shift its hue clearly.
+- **Visible by default.** No scroll-triggered reveals that start at opacity 0 or scale 0: screenshots, print and previews would show blanks. Charts must draw their data on load.
+- **Nothing borrowed.** Never copy the reference site's name, logo, imagery or copy.
+
+## 4. Critique, then fix without flattening
 
 When the page exists, call `critique` with `style` set to the id you used.
 
@@ -59,4 +64,11 @@ When the page exists, call `critique` with `style` set to the id you used.
 - **Several pages:** run critique once per important page.
 - **Responsive work:** run again with `width: 390`.
 
-Fix every high and medium finding, then run critique once more. Tell the user the style you used and the final score.
+Critique checks rules, not taste: contrast, AI-default fingerprints, layout bugs (text on text, sideways scroll, empty charts, a lone item on a grid row, content hidden until scroll) and consistency.
+
+- **Fix narrowly.** Fix every high and medium finding by changing only what it names: darken that text, give those elements room, fix that chart.
+- **Never flatten.** Never delete sections, shorten copy, or swap a bold layout for a centered-card template to raise the score. A 90 with character beats a 100 that looks like a template.
+- **Re-check once.** Run critique once more.
+- **Last look.** Read your page top to bottom once: every item from the brief is there, nothing overlaps or is cut off.
+
+Tell the user the style you used and the final score.

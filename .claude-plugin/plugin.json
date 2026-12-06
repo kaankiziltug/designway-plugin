@@ -1,6 +1,6 @@
 {
   "name": "designway",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Measured design systems from real sites, decks, emails and dashboards. Before you build UI it picks a real style, fits it to your brand color, then critiques the result in a browser and fixes it. Uses the hosted Designway MCP (sign in once).",
   "author": {
     "name": "Designway",
@@ -19,5 +19,10 @@
   "repository": "https://github.com/kaankiziltug/designway-plugin",
   "license": "Apache-2.0",
   "termsOfServiceUrl": "https://designway.md/terms",
-  "supportUrl": "mailto:support@designway.md"
+  "supportUrl": "mailto:support@designway.md",
+  "network": {
+    "hosts": [
+      "api.designway.md"
+    ]
+  }
 }

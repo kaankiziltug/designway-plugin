@@ -1,6 +1,6 @@
 {
   "name": "designway",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Measured design systems from real products, fitted to your brand color, and a browser critique for the UI your agent builds.",
   "author": {
     "name": "Designway",
@@ -22,7 +22,7 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Designway",
-    "shortDescription": "Real design systems and a critique for the UI you build",
+    "shortDescription": "Real design systems for UI",
     "longDescription": "Before Codex writes UI it picks a measured style from a real product (websites, decks, emails, dashboards, docs, app screens), fits it to your brand color with WCAG AA checks, then renders the result in a real browser and fixes what the critique finds.",
     "developerName": "Designway",
     "category": "Creativity",
@@ -38,7 +38,7 @@
       "Restyle this page with our brand color #0f766e and keep it accessible.",
       "Critique this page and fix everything it reports."
     ],
-    "brandColor": "#111111",
+    "brandColor": "#FF5A3C",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"
   }
