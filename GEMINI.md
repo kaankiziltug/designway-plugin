@@ -21,12 +21,12 @@ Call `search_styles` with the brief in plain words: the product, its audience an
 | annual, impact or research report | `reports` |
 | iOS app screen | `apps` |
 
-Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user asked for it. Pick the hit whose product, audience and mood are closest to the brief: you will follow its look closely, so a furniture shop should follow a calm retail page, not a gadget launch. If two hits are close, `compare_styles` shows them side by side; if the pick is near but not right, `similar_styles` gives alternatives.
+Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user asked for it. Each hit comes with a thumbnail of its first screen: look at them. Pick the hit whose look, product, audience and mood are closest to the brief: you will follow its look closely, so a furniture shop should follow a calm retail page, not a gadget launch. If two hits are close, `compare_styles` shows them side by side; if the pick is near but not right, `similar_styles` gives alternatives.
 
-## 1b. Several pages or deliverables: one system, many references
+## 1b. Every page: one system, many references
 
 - **Identity from one style.** Colors, type, spacing and radii come from the single style you picked (or `adapt_style` with the brand color). Never mix tokens from several styles: that reads as a patchwork, not as original.
-- **Structure from many.** For every page beyond the home page (pricing, about, careers, sign-up, security, customers, changelog…), call `page_patterns` with that page type and your style id. It returns the outline real pages of that type share, optional sections, common layouts per section and the example pages closest to your style. Build that outline with your one system's tokens; for more detail, `get_style` on one of the listed pages. Take the structure, never another site's look, copy or images.
+- **Structure from many.** Before you write any page, the home or landing page too (`page_type: "Home page"`), call `page_patterns` with its page type and your style id. It returns the outline real pages of that type share and, for each section, crops of how two real pages close to your style built it; pass `sections` to see the ones your brief needs (for example `["hero", "plans", "testimonials", "faq"]`). Use them: give each section the composition of one of its references (layout, hierarchy, how content is grouped and shown), so the page draws on several real sites, while type, colors, density and surfaces stay your one style. Never take their words, names or images.
 - **Matching deck, email or docs.** Call `similar_styles` with your style id and `kind` set to `slides`, `email` or `docs`, so every deliverable reads as one brand.
 - **More options.** Results are spread across different directions on purpose: pick the one that fits the brief, not automatically the first. To see others, search again with `exclude` set to the ids already shown.
 
