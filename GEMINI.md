@@ -6,9 +6,13 @@ The Designway MCP server holds measured design systems: colors, type scale, spac
 
 If the Designway tools are not loaded yet, search your tools for "designway" first. If they need sign-in, tell the user to run `/mcp`, pick designway, and choose Authenticate.
 
+## 0. Read the brief (one line, before any tool call)
+
+Write one line for yourself: **"Reading this as: <page kind> for <audience>, with a <tone> feel; constraints: <quiet constraints>."** Quiet constraints are things like a regulated or trust-first market, older or non-technical users, a local business, a kids' product, or a brand color. The audience and these constraints decide the look, not your default taste and not the most striking reference.
+
 ## 1. Find a style (before writing any markup)
 
-Call `search_styles` with the brief in plain words: the product, its audience and the feel. Set `kind` to match the deliverable:
+Call `search_styles` with that read in plain words: the product, its audience, the feel and the constraints. Set `kind` to match the deliverable:
 
 | Building | kind |
 |---|---|
@@ -21,7 +25,7 @@ Call `search_styles` with the brief in plain words: the product, its audience an
 | annual, impact or research report | `reports` |
 | iOS app screen | `apps` |
 
-Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user asked for it. Each hit comes with a thumbnail of its first screen: look at them. Pick the hit whose look, product, audience and mood are closest to the brief: you will follow its look closely, so a furniture shop should follow a calm retail page, not a gadget launch. If two hits are close, `compare_styles` shows them side by side; if the pick is near but not right, `similar_styles` gives alternatives.
+Add a filter (`theme`, `accent`, `corners`, `font`, `mood`) only when the user asked for it. Each hit comes with a thumbnail of its first screen: look at them. Pick by fit first, looks second: the hit whose product, audience and mood are closest to your read. You will follow its look closely, so a furniture shop should follow a calm retail page, not a gadget launch, and an operations tool for enterprises should follow a sober B2B product, not a playful consumer brand. If no hit's product and audience are close, search again (other words, `exclude` the ids shown) before settling. If two hits are close, `compare_styles` shows them side by side; if the pick is near but not right, `similar_styles` gives alternatives.
 
 ## 1b. Every page: one system, many references
 
@@ -51,6 +55,13 @@ The style gives you the system. The brief still deserves a page with character a
 - **Give the page a point of view.** Use at least one bold, memorable moment that fits the brand: a striking hero, a confident type size, a color band, an unusual layout. Vary layouts from section to section. A measured system is not a reason to play safe or center everything in cards.
 - **Look like the reference, serve the brief.** Take the reference's headline treatment, density, section rhythm, surfaces and signature moves through the whole page, so someone who knows it sees the family resemblance. Where the reference and the brief conflict, the brief wins: build everything the brief asks for, and leave behind what belongs to the reference's own product (its photos, device mockups, promo banners).
 - **Brand color.** If the user gave a brand color, it takes the accent role. Otherwise keep the reference's accent only if it suits the user's product and tone; if not, pick one that does, in the same role.
+- **Skip the AI defaults.** These make a page read as generated, whatever the style:
+  - a small uppercase label above every section heading (use one on at most a third of the sections);
+  - a hero headline that wraps to 4+ lines, or a hero so tall the main button is below the first screen;
+  - the same row of 3–4 equal cards for section after section (vary the composition);
+  - sections that flip between light and dark grounds (keep one theme; one deliberate band at most);
+  - several unrelated tinted blocks (one tint family unless the brief wants a multi-color look);
+  - long testimonials (1–3 lines, with name, role and company) and invented precise metrics.
 - **Visible by default.** No scroll-triggered reveals that start at opacity 0 or scale 0: screenshots, print and previews would show blanks. Charts must draw their data on load.
 - **Nothing borrowed.** Never copy the reference site's name, logo, imagery or copy.
 - **Accessible charts and labels.** Give a chart `role="img"` and an `aria-label` that states what it shows; put `aria-label` only on elements that have a role (a button, a link, an svg with `role="img"`), never on a plain div or span.
@@ -65,7 +76,7 @@ When the page exists, call `critique` with `style` set to the id you used.
 - **Several pages:** run critique once per important page.
 - **Responsive work:** run again with `width: 390`.
 
-Critique checks rules, not taste: contrast, AI-default fingerprints, layout bugs (text on text, sideways scroll, empty charts, a lone item on a grid row, content hidden until scroll) and consistency.
+Critique checks rules, not taste: contrast, AI-default fingerprints (including the defaults listed above), layout bugs (text on text, sideways scroll, empty charts, a lone item on a grid row, content hidden until scroll) and consistency.
 
 - **Fix narrowly.** Fix every high and medium finding by changing only what it names: darken that text, give those elements room, fix that chart.
 - **Never flatten.** Never delete sections, shorten copy, or swap a bold layout for a centered-card template to raise the score. A 90 with character beats a 100 that looks like a template.
