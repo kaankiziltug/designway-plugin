@@ -42,7 +42,6 @@ Each one opens designway.md in your browser the first time: sign in and click **
   - `similar_styles` and `compare_styles`: alternatives to a pick, and candidates side by side
   - `critique`: render a page in a real browser and score contrast, AI-default patterns and drift from the style
 - **Skill:** `designway` (`GEMINI.md` for Gemini CLI). It covers the whole workflow: find a style, read it, fit it to the brand, build, critique, fix.
-- **SessionStart hook (Claude Code):** one line of context reminding Claude to use the skill whenever it builds UI. Without it, agents often skip the tools.
 
 The MCP needs a Designway Pro plan: [designway.md/pricing](https://designway.md/pricing).
 

@@ -7,17 +7,13 @@
     "url": "https://designway.md"
   },
   "homepage": "https://designway.md/connect",
+  "repository": "https://github.com/kaankiziltug/designway-plugin",
+  "license": "Apache-2.0",
   "keywords": [
     "design",
     "ui",
     "design-system",
     "critique",
     "accessibility"
-  ],
-  "privacyPolicyUrl": "https://designway.md/privacy",
-  "icon": "./.claude-plugin/icon.png",
-  "repository": "https://github.com/kaankiziltug/designway-plugin",
-  "license": "Apache-2.0",
-  "termsOfServiceUrl": "https://designway.md/terms",
-  "supportUrl": "mailto:support@designway.md"
+  ]
 }
