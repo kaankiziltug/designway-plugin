@@ -15,5 +15,8 @@
     "design-system",
     "critique",
     "accessibility"
-  ]
+  ],
+  "privacyPolicyUrl": "https://designway.md/privacy",
+  "termsOfServiceUrl": "https://designway.md/terms",
+  "supportUrl": "mailto:support@designway.md"
 }
