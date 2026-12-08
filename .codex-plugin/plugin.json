@@ -38,8 +38,6 @@
       "Restyle this page with our brand color #0f766e and keep it accessible.",
       "Critique this page and fix everything it reports."
     ],
-    "brandColor": "#FF5A3C",
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    "brandColor": "#FF5A3C"
   }
 }
