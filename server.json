@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.kaankiziltug/designway",
+  "name": "io.github.designwaymd/designway",
   "title": "Designway",
-  "description": "Measured design systems from real products, brand-fitted with AA checks, and a UI critique.",
+  "description": "Measured design systems from real products, brand-fitted with AA checks, pictures and a UI critique.",
   "repository": {
-    "url": "https://github.com/kaankiziltug/designway-plugin",
+    "url": "https://github.com/designwaymd/designway-plugin",
     "source": "github"
   },
   "websiteUrl": "https://designway.md",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "remotes": [
     {
       "type": "streamable-http",
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "designway-mcp",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "transport": {
         "type": "stdio"
       },
