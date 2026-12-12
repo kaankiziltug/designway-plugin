@@ -34,12 +34,13 @@ Each one opens designway.md in your browser the first time: sign in and click **
 
 ## What's inside
 
-- **MCP server:** the hosted Designway MCP at `https://api.designway.md/mcp`, with seven tools:
+- **MCP server:** the hosted Designway MCP at `https://api.designway.md/mcp`, with eight tools:
   - `search_styles`: find measured styles that fit a brief
   - `page_patterns`: how real pages of one type (pricing, about, careers, sign-up…) are built: shared sections in order, layouts, pages to study
   - `get_style`: one style as a brief, DESIGN.md, CSS tokens, Tailwind, W3C design tokens, motion, slides or email
   - `adapt_style`: put your brand color into a style, with every button, link and tint checked against WCAG AA
   - `similar_styles` and `compare_styles`: alternatives to a pick, and candidates side by side
+  - `generate_image`: make a picture the page needs (hero, product, portrait), sized for its slot, and hand back a download link
   - `critique`: render a page in a real browser and score contrast, AI-default patterns and drift from the style
 - **Skill:** `designway` (`GEMINI.md` for Gemini CLI). It covers the whole workflow: find a style, read it, fit it to the brand, build, critique, fix.
 
