@@ -9,7 +9,7 @@ With this plugin, your agent picks a real style before it writes any UI: a page,
 **Claude Code**
 
 ```
-/plugin marketplace add kaankiziltug/designway-plugin
+/plugin marketplace add designwaymd/designway-plugin
 /plugin install designway@designway
 ```
 
@@ -18,14 +18,14 @@ Then run `/mcp`, pick **designway** and choose **Authenticate**.
 **Codex**
 
 ```
-codex plugin marketplace add kaankiziltug/designway-plugin
+codex plugin marketplace add designwaymd/designway-plugin
 codex plugin add designway@designway
 ```
 
 **Gemini CLI**
 
 ```
-gemini extensions install https://github.com/kaankiziltug/designway-plugin
+gemini extensions install https://github.com/designwaymd/designway-plugin
 ```
 
 Then run `/mcp auth designway` inside Gemini CLI.

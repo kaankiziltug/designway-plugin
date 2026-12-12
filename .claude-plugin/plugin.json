@@ -16,7 +16,7 @@
   ],
   "privacyPolicyUrl": "https://designway.md/privacy",
   "icon": "./.claude-plugin/icon.png",
-  "repository": "https://github.com/kaankiziltug/designway-plugin",
+  "repository": "https://github.com/designwaymd/designway-plugin",
   "license": "Apache-2.0",
   "termsOfServiceUrl": "https://designway.md/terms",
   "supportUrl": "mailto:support@designway.md"

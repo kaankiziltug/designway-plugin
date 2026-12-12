@@ -8,7 +8,7 @@
     "url": "https://designway.md"
   },
   "homepage": "https://designway.md/connect",
-  "repository": "https://github.com/kaankiziltug/designway-plugin",
+  "repository": "https://github.com/designwaymd/designway-plugin",
   "license": "Apache-2.0",
   "keywords": [
     "design",
@@ -32,7 +32,7 @@
     "websiteURL": "https://designway.md",
     "privacyPolicyURL": "https://designway.md/privacy",
     "termsOfServiceURL": "https://designway.md/terms",
-    "supportURL": "https://github.com/kaankiziltug/designway-plugin/issues",
+    "supportURL": "https://github.com/designwaymd/designway-plugin/issues",
     "defaultPrompt": [
       "Build a pricing page for a calm, trustworthy fintech in a real measured style.",
       "Restyle this page with our brand color #0f766e and keep it accessible.",
